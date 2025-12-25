@@ -1,0 +1,72 @@
+{
+    "endpoints": [
+        {
+            "id": 1,
+            "name": "price_history",
+            "url": "https://api.example.com/quote/{symbol}/price-history",
+            "description": "Historical price data - Example endpoint configuration",
+            "options": {
+                "timeout": 5000
+            }
+        },
+        {
+            "id": 2,
+            "name": "realtime",
+            "url": "https://api.example.com/quote/{symbol}/realtime",
+            "description": "Real-time price data - Example endpoint configuration",
+            "options": {
+                "timeout": 3000
+            }
+        },
+        {
+            "id": 3,
+            "name": "financial_analysis",
+            "url": "https://api.example.com/quote/{symbol}/financial-analysis",
+            "description": "Financial analysis and key points - Example endpoint configuration",
+            "options": {
+                "timeout": 5000
+            }
+        },
+        {
+            "id": 4,
+            "name": "news",
+            "url": "https://api.example.com/stock-news/{symbol}",
+            "description": "News - Example endpoint configuration",
+            "options": {
+                "timeout": 5000
+            }
+        },
+        {
+            "id": 5,
+            "name": "daily_ratio",
+            "url": "https://api.example.com/quote/{symbol}/daily-ratios",
+            "description": "Daily ratio - Example endpoint configuration",
+            "options": {
+                "timeout": 5000
+            }
+        },
+        {
+            "id": 6,
+            "name": "finance_metrics",
+            "url": "https://api.example.com/quote/{symbol}/financial-data",
+            "description": "Finance metrics - Example endpoint configuration",
+            "options": {
+                "timeout": 5000
+            }
+        },
+        {
+            "id": 7,
+            "name": "company_logo",
+            "url": "https://api.example.com/companyLogos/{symbol}@2x.png",
+            "description": "Company logo - Example endpoint configuration",
+            "options": {
+                "timeout": 5000
+            }
+        }
+    ],
+    "settings": {
+        "defaultTimeout": 5000,
+        "retryAttempts": 3,
+        "retryDelay": 1000
+    }
+}

@@ -1,0 +1,39 @@
+MIT License with Distribution Restriction
+
+Copyright (c) 2025 TheKingHippopotamus
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, and distribute the Software, subject
+to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+2. DISTRIBUTION RESTRICTION: Redistribution of this Software, whether in
+   source or binary form, is prohibited without explicit written permission
+   from the copyright holder (TheKingHippopotamus). This includes but is not
+   limited to:
+   - Publishing the Software on public repositories
+   - Distributing the Software through package managers
+   - Sharing the Software with third parties
+   - Including the Software in commercial products
+
+3. USE PERMISSION: Notwithstanding the distribution restriction above,
+   individuals may use the Software for personal, educational, and commercial
+   purposes without additional permission.
+
+4. MODIFICATION PERMISSION: Users may modify the Software for their own use,
+   but modified versions are subject to the same distribution restrictions.
+
+5. CONTACT FOR DISTRIBUTION PERMISSION: To request permission for distribution,
+   contact TheKingHippopotamus at: https://github.com/TheKingHippopotamus
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

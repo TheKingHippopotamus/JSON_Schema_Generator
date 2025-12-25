@@ -1,0 +1,15 @@
+
+
+{
+    "endpoints": [
+        {
+            "id": 1,
+            "name": "price_history",
+            "url": "https://api.example.com/quote.ashx?aftermarket=0&dateFrom={dateFrom}&dateTo={dateTo}&events=false&financialAttachments=&instrument=stock&patterns=false&premarket=0&rev={revision}&ticker={symbol}&timeframe=d",
+            "description": "Historical price data - Example endpoint configuration",
+            "options": {
+                "timeout": 5000
+            }
+        }
+    ]
+}

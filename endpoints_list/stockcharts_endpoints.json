@@ -1,0 +1,38 @@
+{
+  "symbol": "ticker",
+  "base_url": "https://stockcharts.com/json/api",
+  "responses": {
+    "getfutureearnings": {
+      "url": "https://stockcharts.com/json/api?cmd=getfutureearnings&symbol={ticker}&q={ticker}&search={ticker}",
+      "example": "https://stockcharts.com/json/api?cmd=getfutureearnings&symbol=AAPL&q=AAPL&search=AAPL",
+      "http_code": "works",
+      "body": {
+  "raw": ""
+}
+    },
+    "getreportedearnings": {
+      "url": "https://stockcharts.com/json/api?cmd=getreportedearnings&symbol={ticker}&q={ticker}&search={ticker}",
+      "example": "https://stockcharts.com/json/api?cmd=getfutureearnings&symbol=AAPL&q=AAPL&search=AAPL",
+      "http_code": "works", 
+      "body": {
+  "raw": ""
+}
+    },
+    "getreportedquarterlyearnings": {
+      "url": "https://stockcharts.com/json/api?cmd=getreportedquarterlyearnings&symbol={ticker}&q={ticker}&search={ticker}",
+      "example": "https://stockcharts.com/json/api?cmd=getreportedquarterlyearnings&symbol=AAPL&q=AAPL&search=AAPL",
+      "http_code": "works",
+      "body": {
+  "raw": ""
+}
+    },
+    "getoptions": {
+      "url":"https://stockcharts.com/json/api?cmd=getoptions&symbol={ticker}&q={ticker}&search={ticker}",
+      "example": "https://stockcharts.com/json/api?cmd=getoptions&symbol=AAPL&q=AAPL&search=AAPL",
+      "http_code": "works",
+      "body": {
+  "raw": ""
+}
+    }
+  }
+}
